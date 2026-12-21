@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111114">
+    <meta name="description" content="Artur Kłapciński — projekty, fotografia i kontakt.">
+    <title>Artur Kłapciński — strona osobista</title>
+    <style>
+      @font-face {
+        font-family: "pxplus_ibm_vga8regular";
+        src: url("fonts/WebPlus_IBM_VGA_8x16.woff") format("woff");
+        font-weight: 400;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: "pc98";
+        src: url("fonts/PC_9800.woff") format("woff");
+        font-weight: normal;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      :root {
+        color-scheme: dark;
+        background: #111114;
+        color: #dedee3;
+        font-family: "pxplus_ibm_vga8regular", monospace;
+        font-size: 16px;
+        font-synthesis: none;
+      }
+
+      * { box-sizing: border-box; }
+
+      body {
+        max-width: 784px;
+        margin: 0 auto;
+        padding: 12px 32px;
+        line-height: 1.2;
+        font-family: "pxplus_ibm_vga8regular", monospace;
+      }
+
+      pre, .kana, .blog > h1, h2, h3, h4, h5, small {
+        font-family: "pc98", monospace;
+        text-align: start;
+      }
+
+      h1, h2, h3, h4, h5 { line-height: 1; }
+      code { font-family: "pxplus_ibm_vga8regular", monospace; }
+      b { font-weight: normal !important; text-shadow: 2px 2px #555; }
+
+      ::selection { background: #b6a0fa; color: #111114; }
+
+      a { color: #88c8ff; text-underline-offset: 4px; }
+      a:visited { color: #c5a3f5; }
+      a:hover { color: #111114; background: #88c8ff; }
+      a, p { overflow-wrap: anywhere; }
+      a:focus-visible, button:focus-visible, summary:focus-visible {
+        outline: 2px solid #f3d37b;
+        outline-offset: 5px;
+      }
+
+      .terminal-bar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 8px;
+        padding-bottom: 16px;
+        border-bottom: 1px solid #3c3c46;
+      }
+
+      .prompt { color: #a4d788; }
+      .language-switch { display: flex; gap: 8px; }
+      .language-switch[hidden] { display: none; }
+
+      button {
+        min-width: 44px;
+        min-height: 44px;
+        border: 1px solid #555561;
+        padding: 4px 8px;
+        background: transparent;
+        color: #b2b2c0;
+        font: inherit;
+        cursor: pointer;
+      }
+
+      button[aria-pressed="true"] { background: #a4d788; color: #111114; border-color: #a4d788; }
+      button:hover { border-color: #f3d37b; color: #f3d37b; }
+      button[aria-pressed="true"]:hover { color: #111114; }
+
+      header { margin-bottom: 30px; }
+      h1 { font-size: 32px; font-weight: 400; margin: 32px 0 16px; }
+      .intro, .link-note, footer { color: #b2b2c0; }
+      .intro { margin: 0; }
+      .link-note { margin: 0 0 32px; }
+      section { margin: 0 0 32px; }
+      h2 { font-size: 16px; font-weight: 400; color: #f3d37b; margin: 0 0 12px; }
+      h2::before { content: "# "; color: #b2b2c0; }
+      ul { padding: 0; margin: 0; list-style: none; }
+      li { display: flex; gap: 12px; margin: 4px 0; }
+      li::before { content: ">"; color: #737381; flex-shrink: 0; padding-top: 6px; }
+      li a { display: inline-block; padding: 6px 0; }
+      .photography a { color: #f1a9c5; }
+      .photography a:hover { color: #111114; background: #f1a9c5; }
+      footer { border-top: 1px solid #3c3c46; padding-top: 20px; margin-top: 40px; }
+      footer p { margin: 12px 0 0; }
+      summary { cursor: pointer; width: fit-content; max-width: 100%; }
+
+      @media (max-width: 480px) {
+        body { padding: 24px 20px; }
+        h1 { font-size: 32px; }
+        header { margin-bottom: 32px; }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="terminal-bar">
+        <div>
+          <h1 class="prompt">Artur Kłapciński</h1>
+          <p class="intro" data-i18n="intro">Projekty, fotografia i miejsca, w których mnie znajdziesz.</p>
+        </div>
+        <div class="language-switch" role="group" aria-label="Język strony" hidden>
+          <button type="button" lang="pl" data-language="pl" aria-pressed="true" aria-label="Polski">PL</button>
+          <button type="button" lang="en" data-language="en" aria-pressed="false" aria-label="English">EN</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section aria-labelledby="code-heading">
+        <h2 id="code-heading" data-i18n="code">Kod</h2>
+        <ul>
+          <li><a href="https://gitlab.com/art.klapcinski/" target="_blank" rel="noopener noreferrer" aria-describedby="link-note">GitLab</a></li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="projects-heading">
+        <h2 id="projects-heading" data-i18n="projects">Projekty</h2>
+        <ul>
+          <li><a href="https://moiz.ftp.sh/mapa/" target="_blank" rel="noopener noreferrer" aria-describedby="link-note" data-i18n="map">snapMap</a></li>
+          <li><a href="https://moiz.ftp.sh/renewables_condition_map/" target="_blank" rel="noopener noreferrer" aria-describedby="link-note">Renewables Condition Map</a></li>
+          <li><a href="https://moiz.ftp.sh/snapcityprint/" target="_blank" rel="noopener noreferrer" aria-describedby="link-note">SnapCityPrint</a></li>
+        </ul>
+      </section>
+
+      <section class="photography" aria-labelledby="photography-heading">
+        <h2 id="photography-heading" data-i18n="photography">Fotografia</h2>
+        <ul>
+          <li><a href="https://snapart.pl/" target="_blank" rel="noopener noreferrer" aria-describedby="link-note"><span>SnapArt.pl</span> <span data-i18n="photoDescription"></span></a></li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="contact-heading">
+        <h2 id="contact-heading" data-i18n="contact">Kontakt</h2>
+        <ul>
+          <li><a href="mailto:artur.klapcinski@yahoo.com">artur.klapcinski@yahoo.com</a></li>
+          <li><a href="https://www.linkedin.com/in/arturklapcinski/" target="_blank" rel="noopener noreferrer" aria-describedby="link-note">LinkedIn</a></li>
+          <li><a href="https://www.facebook.com/profile.php?id=100013070921997" target="_blank" rel="noopener noreferrer" aria-describedby="link-note">Facebook</a></li>
+        </ul>
+      </section>
+    </main>
+
+<footer>
+    &copy; 2026-<span id="currentYear"></span> Wszelkie prawa zastrzeżone.
+</footer>
+
+<script>
+    document.getElementById("currentYear").textContent = new Date().getFullYear();
+</script>
+
+    <script>
+      const translations = {
+        pl: {
+          title: "Artur Kłapciński — strona osobista",
+          description: "Artur Kłapciński — projekty, fotografia i kontakt.",
+          languageLabel: "Język strony",
+          intro: "Projekty, fotografia i miejsca, w których mnie znajdziesz.",
+          linkNote: "Linki zewnętrzne otwierają się w nowej karcie.",
+          code: "Kod",
+          projects: "Projekty",
+          map: "Mapa",
+          photography: "Fotografia",
+          photoDescription: "— moja fotografia",
+          contact: "Kontakt",
+          fontInfo: "Czcionki: IBM VGA8 i PC98 / informacje",
+          fontCredit: "WebPlus IBM VGA 8x16, VileR © 2016–2020. Oryginalny plik, bez modyfikacji.",
+          fontSource: "Źródło fontu",
+          fontLicense: "Licencja CC BY-SA 4.0",
+          fontReadme: "Nota autora",
+          pc98Credit: "PC-9800: lokalna kopia ze strony sdomi.pl, bez modyfikacji.",
+          pc98Source: "Źródło i informacje licencyjne"
+        },
+        en: {
+          title: "Artur Kłapciński — personal website",
+          description: "Artur Kłapciński — projects, photography and contact.",
+          languageLabel: "Page language",
+          intro: "Projects, photography and places to find me.",
+          linkNote: "External links open in a new tab.",
+          code: "Code",
+          projects: "Projects",
+          map: "snapMap",
+          photography: "Photography",
+          photoDescription: "",
+          contact: "Contact",
+          fontInfo: "Fonts: IBM VGA8 and PC98 / credits",
+          fontCredit: "WebPlus IBM VGA 8x16, VileR © 2016–2020. Original file, unmodified.",
+          fontSource: "Font source",
+          fontLicense: "CC BY-SA 4.0 license",
+          fontReadme: "Author's notice",
+          pc98Credit: "PC-9800: local copy from sdomi.pl, unmodified.",
+          pc98Source: "Source and licensing information"
+        }
+      };
+
+      const languageSwitch = document.querySelector(".language-switch");
+      const languageButtons = languageSwitch.querySelectorAll("button");
+
+      for (const button of languageButtons) {
+        button.addEventListener("click", () => {
+          const language = button.dataset.language;
+          const text = translations[language];
+          document.documentElement.lang = language;
+          document.title = text.title;
+          document.querySelector('meta[name="description"]').content = text.description;
+          languageSwitch.setAttribute("aria-label", text.languageLabel);
+          for (const element of document.querySelectorAll("[data-i18n]")) {
+            element.textContent = text[element.dataset.i18n];
+          }
+          for (const languageButton of languageButtons) {
+            languageButton.setAttribute("aria-pressed", String(languageButton === button));
+          }
+        });
+      }
+
+      languageSwitch.hidden = false;
+    </script>
+  </body>
+</html>

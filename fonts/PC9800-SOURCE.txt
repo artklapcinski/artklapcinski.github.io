@@ -1,0 +1,14 @@
+Font family: PC-9800
+File: PC_9800.woff (unmodified)
+Source: https://sdomi.pl/css/PC_9800.woff
+Referring stylesheet: https://sdomi.pl/css/font_ibm.css
+
+The source website https://sdomi.pl/ credits dmi and declares its content
+licensed under CC BY-SA 4.0:
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Its HTML explicitly permits borrowing any part of the site.
+The font's embedded name table identifies the family as PC-9800 and does
+not identify a separate author or license.
+
+A copy of the CC BY-SA 4.0 license is provided in IBM-VGA8-LICENSE.txt.
