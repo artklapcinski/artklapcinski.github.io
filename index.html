@@ -99,12 +99,20 @@
       section { margin: 0 0 32px; }
       h2 { font-size: 16px; font-weight: 400; color: #f3d37b; margin: 0 0 12px; }
       h2::before { content: "# "; color: #b2b2c0; }
-      ul { padding: 0; margin: 0; list-style: none; }
+      ul { padding: 8px; margin: 8px; list-style: none; }
       li { display: flex; gap: 12px; margin: 4px 0; }
       li::before { content: ">"; color: #737381; flex-shrink: 0; padding-top: 6px; }
       li a { display: inline-block; padding: 6px 0; }
       .photography a { color: #f1a9c5; }
       .photography a:hover { color: #111114; background: #f1a9c5; }
+      .project-with-subprojects { display: block; }
+      .project-with-subprojects::before { margin-right: 12px; }
+      .subprojects { margin: 4px 0 0 24px; padding: 0; list-style: none; }
+      .subprojects li { display: flex; align-items: flex-start; gap: 8px; margin: 4px 0; }
+      .subprojects li::before { content: ">"; color: #737381; flex: 0 0 auto; padding-top: 6px; }
+      .subprojects li a { flex: 1; min-width: 0; color: #88c8ff; }
+      .subprojects li a:hover { color: #111114; background: #88c8ff; }
+      .subdesc { display: block; margin-left: 16px; color: #b2b2c0; font-size: 0.85em; line-height: 1.4; }
       footer { border-top: 1px solid #3c3c46; padding-top: 20px; margin-top: 40px; }
       footer p { margin: 12px 0 0; }
       summary { cursor: pointer; width: fit-content; max-width: 100%; }
@@ -141,10 +149,15 @@
       <section aria-labelledby="projects-heading">
         <h2 id="projects-heading" data-i18n="projects">Projekty osobiste</h2>
         <ul>
-          <li><a href="https://animaurbis.hal.se/mapa/" target="_blank" rel="noopener noreferrer" aria-describedby="link-note" data-i18n="map">snapMap</a></li>
-          <li><a href="https://animaurbis.hal.se/renewables_condition_map/" target="_blank" rel="noopener noreferrer" aria-describedby="link-note">Renewables Condition Map</a></li>
+          <li><a href="https://animaurbis.hal.se/mapa/" target="_blank" rel="noopener noreferrer" aria-describedby="link-note">snapMap</a></li>
           <li><a href="https://animaurbis.hal.se/snapcityprint/" target="_blank" rel="noopener noreferrer" aria-describedby="link-note">SnapCityPrint</a></li>
-          <li><a href="https://gitlab.com/art.klapcinski/flowdata-platform/" target="_blank" rel="noopener noreferrer" aria-describedby="link-note">FlowdataPlatform - continuous development</a></li>
+          <li class="project-with-subprojects">
+            <a href="https://gitlab.com/art.klapcinski/flowdata-platform/" target="_blank" rel="noopener noreferrer" aria-describedby="link-note">FlowdataPlatform — continuous development</a>
+            <ul class="subprojects">
+              <li><a href="https://animaurbis.hal.se/renewables_condition_map/" target="_blank" rel="noopener noreferrer">Renewables Condition Map - energy & renewables dashboards (ENTSO-E, GTFS-RT) served from FlowdataPlatform via Grafana</a></li>
+              <li><a href="https://animaurbis.hal.se/publictransportlookup/" target="_blank" rel="noopener noreferrer">PublicTransportLookUp - real-time public transport maps (Warsaw, Poznań, Wrocław, Kraków) from FlowdataPlatform via Grafana</a></li>
+            </ul>
+          </li>
           <li><a href="https://animaurbis.hal.se/achtungdierust/" target="_blank" rel="noopener noreferrer" aria-describedby="link-note">Achtung Die Rust!</a></li>
         </ul>
       </section>
